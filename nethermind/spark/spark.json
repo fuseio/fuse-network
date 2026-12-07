@@ -1,0 +1,287 @@
+{
+    "name": "FuseNetwork",
+    "engine": {
+        "authorityRound": {
+            "params": {
+                "stepDuration": {
+                    "0": "5",
+                    "1795604400": "2"
+                },
+                "blockReward": "0x0",
+                "blockRewardContractAddress": "0x52B9b9585e1b50DA5600f7dbD94E9fE68943162c",
+                "blockRewardContractTransition": 1000,
+                "validators": {
+                    "multi": {
+                        "0": {
+                            "list": [
+                                "0xba7829b381f07cca0d186bdf619fdc6c7f756d0a"
+                            ]
+                        },
+                        "1000": {
+                            "safeContract": "0xC8c3a332f9e4CE6bfFFcf967026cB006Db2311c7"
+                        },
+                        "6905799": {
+                            "list": [
+                                "0x379e81df609e8235c9026f25a379d49a27b10d30",
+                                "0xba7829b381f07cca0d186bdf619fdc6c7f756d0a",
+                                "0xe4cc9b2836ba373c3ccf473cbb15ed07007963ee",
+                                "0xbc048d3064fd912b40a9aadcf67a14fd4601db77"
+                            ]
+                        },
+                        "6910122": {
+                            "list": [
+                                "0x379e81df609e8235c9026f25a379d49a27b10d30"
+                            ]
+                        },
+                        "6925000": {
+                            "list": [
+                                "0x379e81df609e8235c9026f25a379d49a27b10d30",
+                                "0xba7829b381f07cca0d186bdf619fdc6c7f756d0a",
+                                "0xe4cc9b2836ba373c3ccf473cbb15ed07007963ee",
+                                "0xbc048d3064fd912b40a9aadcf67a14fd4601db77"
+                            ]
+                        },
+                        "13608000": {
+                            "list": [
+                                "0xba7829b381f07cca0d186bdf619fdc6c7f756d0a",
+                                "0xe4cc9b2836ba373c3ccf473cbb15ed07007963ee",
+                                "0xbc048d3064fd912b40a9aadcf67a14fd4601db77"
+                            ]
+                        },
+                        "13639200": {
+                            "safeContract": "0x8C682051D70301A0ca913Ce0A0e71539702E1122"
+                        }
+                    }
+                },
+                "blockRewardContractTransitions": {
+                    "13639200": "0xEa2151b6095CB76ECc57A57DE166728dd9b53Ed9"
+                }
+            }
+        }
+    },
+    "params": {
+        "gasLimitBoundDivisor": "0x400",
+        "maximumExtraDataSize": "0x20",
+        "minGasLimit": "0x1388",
+        "networkID": "0x07b",
+        "eip155Transition": 0,
+        "validateChainIdTransition": 0,
+        "eip140Transition": 0,
+        "eip211Transition": 0,
+        "eip214Transition": 0,
+        "eip658Transition": 0,
+        "eip150Transition": "0x0",
+        "eip160Transition": "0x0",
+        "eip161abcTransition": "0x0",
+        "eip161dTransition": "0x0",
+        "eip98Transition": "0x7fffffffffffff",
+        "eip145Transition": "0x6bf64",
+        "eip1014Transition": "0x6bf64",
+        "eip1052Transition": "0x6bf64",
+        "eip1283Transition": "0x13d620",
+        "eip1344Transition": "0x13d620",
+        "eip1706Transition": "0x13d620",
+        "eip1884Transition": "0x13d620",
+        "eip2028Transition": "0x13d620",
+        "eip2929Transition": "0x13d620",
+        "eip2930Transition": "0x13d620",
+        "eip1559Transition": "0xE06938",
+        "eip2565Transition": "0xF4FC04",
+        "eip3198Transition": "0xF4FC04",
+        "eip3529Transition": "0xF4FC04",
+        "eip3541Transition": "0xF4FC04",
+        "eip1559BaseFeeMinValueTransition": "0xF4FC04",
+        "eip3651TransitionTimestamp": "0x664746C0",
+        "eip3855TransitionTimestamp": "0x664746C0",
+        "eip3860TransitionTimestamp": "0x664746C0",
+        "eip1153TransitionTimestamp": "0x664746C0",
+        "eip5656TransitionTimestamp": "0x664746C0",
+        "eip6780TransitionTimestamp": "0x664746C0",
+        "eip7702TransitionTimestamp": "0x6b06bfb0",
+        "eip7951TransitionTimestamp": "0x6b06bfb0",
+        "eip2537TransitionTimestamp": "0x6b06bfb0",
+        "eip7939TransitionTimestamp": "0x6b06bfb0",
+        "eip7623TransitionTimestamp": "0x6b06bfb0",
+        "eip7825TransitionTimestamp": "0x6b06bfb0",
+        "eip7823TransitionTimestamp": "0x6b06bfb0",
+        "eip7883TransitionTimestamp": "0x6b06bfb0",
+        "eip7934TransitionTimestamp": "0x6b06bfb0",
+        "eip1559BaseFeeMaxChangeDenominator": "0x8",
+        "eip1559ElasticityMultiplier": "0x2",
+        "eip1559BaseFeeInitialValue": "0x3b9aca00",
+        "eip1559BaseFeeMinValue": "0x2540be400",
+        "maxCodeSize": 24576,
+        "maxCodeSizeTransition": "0x0"
+    },
+    "genesis": {
+        "seal": {
+            "authorityRound": {
+                "step": "0x0",
+                "signature": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            }
+        },
+        "difficulty": "0x20000",
+        "baseFeePerGas": "0x2540BE400",
+        "gasLimit": "0x5F5E100"
+    },
+    "nodes": [
+        "enode://4d2824d05ff74ac44039db51edd3e97c4e6cd488eb3a46d6b48cc1d536d56cbd765c004564d67ca29d1215da0adeb67a4fe1283a2189de7c81f0f962dd6a91cc@40.160.4.239:30303",
+        "enode://c1c1cfae020ca8d09e0b651999ed4e2516f6e0dc3dfb47a4c8b45fb950d3fc68bfc570620f1607f28fe5eb7a9639c1a48ce45082fdc51b7fee7a40f5b1f32724@40.160.4.143:30303"
+    ],
+    "accounts": {
+        "0x0000000000000000000000000000000000000001": {
+            "balance": "1",
+            "builtin": {
+                "name": "ecrecover",
+                "pricing": {
+                    "linear": {
+                        "base": 3000,
+                        "word": 0
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000002": {
+            "balance": "1",
+            "builtin": {
+                "name": "sha256",
+                "pricing": {
+                    "linear": {
+                        "base": 60,
+                        "word": 12
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000003": {
+            "balance": "1",
+            "builtin": {
+                "name": "ripemd160",
+                "pricing": {
+                    "linear": {
+                        "base": 600,
+                        "word": 120
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000004": {
+            "balance": "1",
+            "builtin": {
+                "name": "identity",
+                "pricing": {
+                    "linear": {
+                        "base": 15,
+                        "word": 3
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000005": {
+            "builtin": {
+                "name": "modexp",
+                "pricing": {
+                    "0": {
+                        "price": {
+                            "modexp": {
+                                "divisor": 20
+                            }
+                        }
+                    },
+                    "0xF4FC04": {
+                        "info": "EIP-2565: ModExp Gas Cost.",
+                        "price": {
+                            "modexp2565": {}
+                        }
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000006": {
+            "builtin": {
+                "name": "alt_bn128_add",
+                "pricing": {
+                    "0": {
+                        "price": {
+                            "alt_bn128_const_operations": {
+                                "price": 500
+                            }
+                        }
+                    },
+                    "0xF4FC04": {
+                        "info": "EIP-1108 Istanbul HF",
+                        "price": {
+                            "alt_bn128_const_operations": {
+                                "price": 150
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000007": {
+            "builtin": {
+                "name": "alt_bn128_mul",
+                "pricing": {
+                    "0": {
+                        "price": {
+                            "alt_bn128_const_operations": {
+                                "price": 4000
+                            }
+                        }
+                    },
+                    "0xF4FC04": {
+                        "info": "EIP-1108 Istanbul HF",
+                        "price": {
+                            "alt_bn128_const_operations": {
+                                "price": 6000
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000008": {
+            "builtin": {
+                "name": "alt_bn128_pairing",
+                "pricing": {
+                    "0": {
+                        "price": {
+                            "alt_bn128_pairing": {
+                                "base": 100000,
+                                "pair": 80000
+                            }
+                        }
+                    },
+                    "0xF4FC04": {
+                        "info": "EIP-1108 Istanbul HF",
+                        "price": {
+                            "alt_bn128_pairing": {
+                                "base": 45000,
+                                "pair": 34000
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "0x0000000000000000000000000000000000000009": {
+            "builtin": {
+                "name": "blake2_f",
+                "pricing": {
+                    "0xF4FC04": {
+                        "info": "EIP-152 Istanbul HF",
+                        "price": {
+                            "blake2_f": {
+                                "gas_per_round": 1
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "0xba7829b381f07cca0d186bdf619fdc6c7f756d0a": {
+            "balance": "300000000000000000000000000"
+        }
+    }
+}
